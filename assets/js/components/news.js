@@ -16,7 +16,6 @@ function cardMarkup(item, index) {
   return `
     <article class="news-card ${featured ? 'news-card--featured' : ''}"
       tabindex="0" role="button" data-news-id="${escapeHtml(item.id)}"
-      aria-label="Haberi aç: ${escapeHtml(item.title)}"
       style="--d:${Math.min(index * 45, 220)}ms">
       <div class="news-card__media">
         <img src="${item.image}" alt="${escapeHtml(item.imageAlt)}" loading="${index < 2 ? 'eager' : 'lazy'}" />
