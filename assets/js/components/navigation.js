@@ -13,7 +13,6 @@ import {
 let navBooted = false;
 let currentSection = '';
 
-/* ---------- Yapılandırmayı arayüze yaz ---------- */
 
 export function applyConfig() {
   const { game, release, server } = siteConfig;
@@ -40,7 +39,6 @@ export function applyConfig() {
   if (year) year.textContent = String(new Date().getFullYear());
 }
 
-/* ---------- Hero istatistikleri ---------- */
 
 function renderStats() {
   const container = $('#hero-stats');
@@ -85,7 +83,6 @@ function renderStats() {
   }, 420);
 }
 
-/* ---------- Navigasyon ---------- */
 
 function positionIndicator(link) {
   const indicator = $('#nav-indicator');
@@ -217,7 +214,6 @@ function initHeroEffects() {
   });
 }
 
-/* ---------- Footer & bağlantılar ---------- */
 
 function initFooter() {
   const socials = $('#footer-socials');
@@ -283,7 +279,6 @@ function initLinkFeedback() {
   }
 }
 
-/* ---------- Başlat ---------- */
 
 export function initNavigation() {
   if (navBooted) return;

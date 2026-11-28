@@ -1,7 +1,3 @@
-/* ============================================================
-   BLOODFANG — Duyarlı katman
-   ============================================================ */
-
 @media (max-width: 1240px) {
   .wolves-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -488,4 +484,22 @@
   .requirements__table {
     min-width: 400px;
   }
+}
+
+
+@media (max-width: 760px) {
+  .trailer {
+    grid-template-columns: 1fr;
+  }
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .press-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 620px) {
+  .gallery { grid-template-columns: 1fr; }
+  .press-strip { grid-template-columns: 1fr; }
 }

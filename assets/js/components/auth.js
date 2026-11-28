@@ -16,7 +16,7 @@ function saveUser(user) {
   try {
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify(user));
   } catch {
-    /* Depolama kapalıysa sessizce devam et */
+    
   }
 }
 

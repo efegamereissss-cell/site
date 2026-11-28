@@ -1,10 +1,3 @@
-/* ============================================================
-   BLOODFANG — Bileşenler
-   Butonlar, sekmeler, kartlar, modallar, bildirimler
-   ============================================================ */
-
-/* ---------- Butonlar ---------- */
-
 .btn {
   position: relative;
   display: inline-flex;
@@ -123,7 +116,6 @@
   background: rgba(220, 38, 38, 0.08);
 }
 
-/* ---------- Sekmeler ---------- */
 
 .tabs {
   position: relative;
@@ -227,7 +219,6 @@
   background: rgba(220, 38, 38, 0.16);
 }
 
-/* ---------- Rozetler ---------- */
 
 .badge {
   display: inline-flex;
@@ -294,7 +285,6 @@
   box-shadow: 0 0 8px #22c55e;
 }
 
-/* ---------- Haber kartları ---------- */
 
 @keyframes cardIn {
   from {
@@ -509,7 +499,6 @@
   backdrop-filter: blur(6px);
 }
 
-/* ---------- Kurt kartları ---------- */
 
 .wolves-grid {
   display: grid;
@@ -693,7 +682,6 @@
   font-weight: 600;
 }
 
-/* ---------- Silah listesi ---------- */
 
 .weapon-filters {
   display: flex;
@@ -852,7 +840,6 @@
   letter-spacing: 0.03em;
 }
 
-/* ---------- Harita kartları ---------- */
 
 .maps-grid {
   display: grid;
@@ -986,7 +973,6 @@
   height: 12px;
 }
 
-/* ---------- Mod kartları ---------- */
 
 .modes-block {
   margin-top: 62px;
@@ -1069,7 +1055,6 @@
   text-transform: uppercase;
 }
 
-/* ---------- Modal ---------- */
 
 .modal {
   position: fixed;
@@ -1150,7 +1135,7 @@
   }
 }
 
-/* Haber detayı */
+
 .news-detail__media {
   position: relative;
   aspect-ratio: 16 / 7;
@@ -1245,7 +1230,6 @@
   border-top: 1px solid var(--line-soft);
 }
 
-/* ---------- Auth ---------- */
 
 .auth {
   display: grid;
@@ -1462,7 +1446,6 @@
   width: 100%;
 }
 
-/* ---------- İndirme modalı ---------- */
 
 .download-modal__art {
   position: relative;
@@ -1556,7 +1539,6 @@
   font-size: 9.5px;
 }
 
-/* ---------- Bildirimler ---------- */
 
 .toast-region {
   position: fixed;
@@ -1621,7 +1603,6 @@
   }
 }
 
-/* ---------- Diğer ---------- */
 
 .to-top {
   position: fixed;

@@ -1,4 +1,4 @@
-/* Yardımcı fonksiyonlar: DOM, ikon, bildirim, modal, biçimlendirme */
+
 
 export const $ = (selector, scope = document) => scope.querySelector(selector);
 export const $$ = (selector, scope = document) => Array.from(scope.querySelectorAll(selector));
@@ -34,7 +34,6 @@ export function debounce(fn, wait = 120) {
   };
 }
 
-/* ---------- Bildirimler ---------- */
 
 const toastIcons = {
   success: 'check',
@@ -64,7 +63,6 @@ export function toast(message, type = 'info', duration = 3800) {
   });
 }
 
-/* ---------- Modal sistemi ---------- */
 
 let activeModal = null;
 let lastFocused = null;
@@ -148,7 +146,6 @@ export function initModalSystem() {
   });
 }
 
-/* ---------- Pano ---------- */
 
 export async function copyText(text, successMessage = 'Panoya kopyalandı.') {
   try {
@@ -172,7 +169,6 @@ export async function copyText(text, successMessage = 'Panoya kopyalandı.') {
   }
 }
 
-/* ---------- Sekme kaydırıcısı ---------- */
 
 export function initTabs(container, onChange) {
   if (!container) return null;
@@ -228,7 +224,6 @@ export function initTabs(container, onChange) {
   return { activate, moveThumb };
 }
 
-/* ---------- Görsel reveal ---------- */
 
 export function initReveal() {
   const items = $$('[data-reveal]');

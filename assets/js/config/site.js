@@ -1,9 +1,4 @@
-/**
- * BLOODFANG — Tek merkezli site yapılandırması
- * ------------------------------------------------------------
- * Sürüm, indirme bağlantısı, sosyal medya ve sunucu bilgileri
- * yalnızca bu dosyadan yönetilir. Tüm arayüz bu değerleri okur.
- */
+
 
 export const siteConfig = {
   game: {
@@ -19,9 +14,6 @@ export const siteConfig = {
     platforms: ['Windows PC', 'Steam', 'Epic Games'],
   },
 
-  /* ------------------------------------------------------------------
-   *  SÜRÜM & İNDİRME — Yalnızca buradan değiştirin
-   * ------------------------------------------------------------------ */
   release: {
     version: 'v1.4.2',
     build: '2026.11.28',

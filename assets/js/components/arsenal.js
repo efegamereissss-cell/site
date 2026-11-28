@@ -14,7 +14,6 @@ const accentMap = {
 let weaponFilter = 'all';
 let arsenalBooted = false;
 
-/* ---------- Silah çizimleri ---------- */
 
 function weaponIcon(type) {
   const common = 'fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"';
@@ -51,7 +50,6 @@ function weaponIcon(type) {
   }
 }
 
-/* ---------- Kurtlar ---------- */
 
 function wolfCard(wolf, index) {
   const accent = accentMap[wolf.accent] || accentMap.red;
@@ -93,7 +91,6 @@ function wolfCard(wolf, index) {
   `;
 }
 
-/* ---------- Silahlar ---------- */
 
 function groupOf(weapon) {
   if (weapon.type === 'Keskin Nişancı') return 'sniper';
@@ -143,7 +140,6 @@ function setWeaponFilter(filter) {
   renderWeapons();
 }
 
-/* ---------- Başlat ---------- */
 
 export function initArsenal() {
   if (arsenalBooted) return;
