@@ -16,11 +16,9 @@
   white-space: nowrap;
   isolation: isolate;
   overflow: hidden;
-  transition:
     transform 180ms var(--ease),
     background-color 180ms var(--ease),
     border-color 180ms var(--ease),
-    box-shadow 220ms var(--ease),
     color 180ms var(--ease);
 }
 .btn .icon {
@@ -28,10 +26,8 @@
   height: 17px;
 }
 .btn:hover {
-  transform: translateY(-2px);
 }
 .btn:active {
-  transform: translateY(0);
 }
 .btn--sm {
   padding: 9px 15px;
@@ -58,8 +54,7 @@
 .btn--primary {
   color: #fff;
   border-color: rgba(248, 113, 113, 0.35);
-  background: linear-gradient(180deg, #ef4444 0%, #c81e1e 55%, #991b1b 100%);
-  box-shadow:
+  background: #111;
     inset 0 1px 0 rgba(255, 255, 255, 0.22),
     0 8px 24px rgba(185, 28, 28, 0.3);
 }
@@ -68,18 +63,14 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(110deg, transparent 20%, rgba(255, 255, 255, 0.18) 48%, transparent 76%);
-  transform: translateX(-130%);
-  transition: transform 520ms var(--ease);
+  background: #111 48%, transparent 76%);
 }
 .btn--primary:hover {
-  background: linear-gradient(180deg, #f87171 0%, #dc2626 55%, #b91c1c 100%);
-  box-shadow:
+  background: #111;
     inset 0 1px 0 rgba(255, 255, 255, 0.25),
     0 12px 34px rgba(220, 38, 38, 0.4);
 }
 .btn--primary:hover::after {
-  transform: translateX(130%);
 }
 
 .btn--ghost {
@@ -97,8 +88,6 @@
   background: rgba(9, 13, 20, 0.4);
   border-color: rgba(148, 163, 184, 0.3);
   color: #e8edf6;
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
 }
 .btn--glass:hover {
   background: rgba(23, 30, 46, 0.75);
@@ -142,11 +131,9 @@
   z-index: 0;
   width: 0;
   border-radius: 6px;
-  background: linear-gradient(180deg, #dc2626, #991b1b);
-  box-shadow:
+  background: #111;
     inset 0 1px 0 rgba(255, 255, 255, 0.18),
     0 6px 18px rgba(220, 38, 38, 0.28);
-  transition:
     transform 280ms var(--ease),
     width 280ms var(--ease);
 }
@@ -165,7 +152,6 @@
   letter-spacing: 0.08em;
   text-transform: uppercase;
   white-space: nowrap;
-  transition: color 180ms var(--ease);
 }
 .tab .icon {
   width: 16px;
@@ -204,7 +190,6 @@
   font-weight: 600;
   letter-spacing: 0.07em;
   text-transform: uppercase;
-  transition:
     color 180ms var(--ease),
     border-color 180ms var(--ease),
     background-color 180ms var(--ease);
@@ -233,8 +218,6 @@
   line-height: 1.4;
   text-transform: uppercase;
   background: rgba(8, 10, 15, 0.72);
-  backdrop-filter: blur(6px);
-  -webkit-backdrop-filter: blur(6px);
 }
 .badge--red {
   color: #fca5a5;
@@ -282,18 +265,15 @@
   height: 5px;
   border-radius: 50%;
   background: #22c55e;
-  box-shadow: 0 0 8px #22c55e;
 }
 
 
 @keyframes cardIn {
   from {
     opacity: 0;
-    transform: translateY(16px);
   }
   to {
     opacity: 1;
-    transform: none;
   }
 }
 
@@ -304,18 +284,15 @@
   align-items: stretch;
 }
 .news-card {
-  animation: cardIn 460ms var(--ease-out) backwards;
   animation-delay: var(--d, 0s);
 }
 .wolf-card,
 .weapon-row,
 .map-card,
 .mode-card {
-  animation: cardIn 520ms var(--ease-out) backwards;
 }
 .news-grid.is-switching .news-card {
   opacity: 0;
-  transform: translateY(10px);
 }
 
 .news-card {
@@ -326,18 +303,14 @@
   text-align: left;
   border: 1px solid var(--line);
   border-radius: 12px;
-  background: linear-gradient(180deg, #161d2b 0%, #0f141f 100%);
+  background: #111;
   cursor: pointer;
-  transition:
     transform 220ms var(--ease),
     border-color 220ms var(--ease),
-    box-shadow 220ms var(--ease),
     opacity 220ms var(--ease);
 }
 .news-card:hover {
-  transform: translateY(-4px);
   border-color: rgba(239, 68, 68, 0.48);
-  box-shadow:
     0 22px 44px rgba(0, 0, 0, 0.45),
     0 0 0 1px rgba(239, 68, 68, 0.12);
 }
@@ -351,16 +324,14 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 520ms var(--ease);
 }
 .news-card:hover .news-card__media img {
-  transform: scale(1.055);
 }
 .news-card__media::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, transparent 35%, rgba(10, 14, 21, 0.55) 100%);
+  background: #111 100%);
   pointer-events: none;
 }
 .news-card__cat {
@@ -403,7 +374,6 @@
   letter-spacing: 0.006em;
   text-transform: none;
   color: #f0f4fa;
-  transition: color 180ms var(--ease);
 }
 .news-card:hover .news-card__title {
   color: #fff;
@@ -433,10 +403,8 @@
   width: 14px;
   height: 14px;
   color: var(--red-bright);
-  transition: transform 200ms var(--ease);
 }
 .news-card:hover .news-card__more .icon {
-  transform: translateX(4px);
 }
 
 .news-card--featured {
@@ -451,8 +419,8 @@
 }
 .news-card--featured .news-card__media::after {
   background:
-    linear-gradient(180deg, rgba(8, 10, 15, 0.1) 0%, rgba(8, 10, 15, 0.55) 52%, rgba(8, 10, 15, 0.96) 100%),
-    linear-gradient(90deg, rgba(8, 10, 15, 0.72) 0%, transparent 65%);
+    #111 0%, rgba(8, 10, 15, 0.55) 52%, rgba(8, 10, 15, 0.96) 100%),
+    #111 0%, transparent 65%);
 }
 .news-card--featured .news-card__body {
   position: relative;
@@ -496,7 +464,6 @@
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  backdrop-filter: blur(6px);
 }
 
 
@@ -512,16 +479,12 @@
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 12px;
-  background: linear-gradient(180deg, #141b28 0%, #0c111a 100%);
-  transition:
+  background: #111;
     transform 220ms var(--ease),
     border-color 220ms var(--ease),
-    box-shadow 220ms var(--ease);
 }
 .wolf-card:hover {
-  transform: translateY(-5px);
   border-color: var(--accent, var(--red));
-  box-shadow:
     0 24px 44px rgba(0, 0, 0, 0.5),
     0 0 26px rgba(220, 38, 38, 0.1);
 }
@@ -535,16 +498,14 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 560ms var(--ease), filter 300ms var(--ease);
 }
 .wolf-card:hover .wolf-card__media img {
-  transform: scale(1.045);
 }
 .wolf-card__media::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, transparent 55%, rgba(8, 11, 17, 0.9) 100%);
+  background: #111 100%);
   pointer-events: none;
 }
 .wolf-card__role {
@@ -574,7 +535,6 @@
   font-size: 25px;
   line-height: 1;
   color: #fff;
-  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.6);
 }
 .wolf-card__tagline {
   margin-top: 4px;
@@ -657,8 +617,7 @@
   display: block;
   height: 100%;
   border-radius: 2px;
-  background: linear-gradient(90deg, var(--accent, var(--red)), #f8b4b4);
-  box-shadow: 0 0 8px rgba(255, 255, 255, 0.15);
+  background: #111), #f8b4b4);
 }
 .wolf-stat__val {
   color: #aab5c8;
@@ -704,8 +663,7 @@
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 10px;
-  background: linear-gradient(90deg, #131a27 0%, rgba(15, 20, 31, 0.55) 100%);
-  transition:
+  background: #111 100%);
     transform 220ms var(--ease),
     border-color 220ms var(--ease),
     background-color 220ms var(--ease);
@@ -717,12 +675,10 @@
   width: 2px;
   background: var(--accent, var(--red));
   opacity: 0;
-  transition: opacity 200ms var(--ease);
 }
 .weapon-row:hover {
-  transform: translateX(4px);
   border-color: rgba(239, 68, 68, 0.4);
-  background: linear-gradient(90deg, #17202f 0%, rgba(15, 20, 31, 0.6) 100%);
+  background: #111 100%);
 }
 .weapon-row:hover::before {
   opacity: 1;
@@ -740,7 +696,6 @@
   max-width: 86px;
   height: auto;
   overflow: visible;
-  transition: color 200ms var(--ease);
 }
 .weapon-row:hover .weapon-row__icon {
   color: #fff;
@@ -816,7 +771,7 @@
   display: block;
   height: 100%;
   border-radius: 2px;
-  background: linear-gradient(90deg, var(--accent, var(--red)), rgba(255, 255, 255, 0.75));
+  background: #111), rgba(255, 255, 255, 0.75));
 }
 .weapon-row__ammo {
   display: flex;
@@ -856,15 +811,11 @@
   border-radius: 14px;
   background: #0a0f18;
   isolation: isolate;
-  transition:
     transform 260ms var(--ease),
     border-color 260ms var(--ease),
-    box-shadow 260ms var(--ease);
 }
 .map-card:hover {
-  transform: translateY(-5px);
   border-color: var(--accent, var(--red));
-  box-shadow: 0 26px 54px rgba(0, 0, 0, 0.5);
 }
 .map-card__bg {
   position: absolute;
@@ -875,11 +826,8 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 700ms var(--ease), filter 400ms var(--ease);
 }
 .map-card:hover .map-card__bg img {
-  transform: scale(1.06);
-  filter: brightness(1.1);
 }
 .map-card::after {
   content: "";
@@ -887,8 +835,8 @@
   inset: 0;
   z-index: -1;
   background:
-    linear-gradient(180deg, rgba(5, 7, 11, 0.15) 0%, rgba(5, 7, 11, 0.4) 45%, rgba(5, 7, 11, 0.96) 100%),
-    linear-gradient(0deg, rgba(5, 7, 11, 0.5), transparent 55%);
+    #111 0%, rgba(5, 7, 11, 0.4) 45%, rgba(5, 7, 11, 0.96) 100%),
+    #111, transparent 55%);
 }
 .map-card__top {
   display: flex;
@@ -917,7 +865,6 @@
   font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  backdrop-filter: blur(6px);
 }
 .map-card__content {
   display: flex;
@@ -1003,8 +950,7 @@
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 11px;
-  background: linear-gradient(150deg, #141b28, #0c111a);
-  transition:
+  background: #111;
     transform 220ms var(--ease),
     border-color 220ms var(--ease);
 }
@@ -1016,7 +962,6 @@
   background: var(--accent, var(--red));
 }
 .mode-card:hover {
-  transform: translateY(-3px);
   border-color: var(--accent, var(--red));
 }
 .mode-card__icon {
@@ -1071,9 +1016,6 @@
   position: absolute;
   inset: 0;
   background: rgba(3, 5, 9, 0.8);
-  backdrop-filter: blur(7px);
-  -webkit-backdrop-filter: blur(7px);
-  animation: fadeIn 200ms var(--ease);
 }
 .modal__dialog {
   position: relative;
@@ -1083,9 +1025,7 @@
   overflow: auto;
   border: 1px solid #2c3a52;
   border-radius: 16px;
-  background: linear-gradient(180deg, #141b29 0%, #0b1018 100%);
-  box-shadow: 0 40px 90px rgba(0, 0, 0, 0.7);
-  animation: modalIn 260ms var(--ease-out);
+  background: #111;
   overscroll-behavior: contain;
 }
 .modal__dialog--auth {
@@ -1107,8 +1047,6 @@
   border-radius: 50%;
   background: rgba(8, 11, 17, 0.72);
   color: #cbd5e1;
-  backdrop-filter: blur(8px);
-  transition:
     color 180ms var(--ease),
     border-color 180ms var(--ease),
     transform 180ms var(--ease);
@@ -1116,7 +1054,6 @@
 .modal__close:hover {
   color: #fff;
   border-color: var(--red-bright);
-  transform: rotate(90deg);
 }
 .modal__close .icon {
   width: 18px;
@@ -1131,7 +1068,6 @@
 @keyframes modalIn {
   from {
     opacity: 0;
-    transform: translateY(18px) scale(0.98);
   }
 }
 
@@ -1151,7 +1087,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, transparent 30%, rgba(11, 16, 24, 0.9) 100%);
+  background: #111 100%);
 }
 .news-detail__badges {
   position: absolute;
@@ -1242,8 +1178,8 @@
   overflow: hidden;
   border-right: 1px solid var(--line);
   background:
-    radial-gradient(420px 380px at 70% 40%, rgba(220, 38, 38, 0.14), transparent 70%),
-    linear-gradient(160deg, #111827 0%, #0a0e16 100%);
+    #111, transparent 70%),
+    #111;
 }
 .auth__intro h2 {
   margin-top: 4px;
@@ -1291,8 +1227,8 @@
   width: 280px;
   opacity: 0.55;
   pointer-events: none;
-  mask-image: linear-gradient(180deg, transparent, #000 45%);
-  -webkit-mask-image: linear-gradient(180deg, transparent, #000 45%);
+  mask-image: #111;
+  -webkit-mask-image: #111;
 }
 .auth__form {
   padding: 38px 36px 30px;
@@ -1333,9 +1269,7 @@
   font-weight: 400;
   letter-spacing: 0;
   text-transform: none;
-  transition:
     border-color 180ms var(--ease),
-    box-shadow 180ms var(--ease);
 }
 .field input::placeholder {
   color: #4f5b70;
@@ -1343,7 +1277,6 @@
 .field input:focus {
   outline: none;
   border-color: rgba(239, 68, 68, 0.7);
-  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.12);
 }
 .field__wrap {
   position: relative;
@@ -1361,8 +1294,6 @@
   height: 32px;
   border-radius: 5px;
   color: #7e8ba1;
-  transform: translateY(-50%);
-  transition: color 160ms var(--ease);
 }
 .field__eye:hover {
   color: #fff;
@@ -1403,13 +1334,12 @@
 .text-link {
   color: #c3cddb;
   font-size: 11.5px;
-  transition: color 160ms var(--ease);
 }
 .text-link:hover {
   color: var(--red-bright);
 }
 .form-note {
-  color: #66748a;
+  color: #94a3b8;
   font-size: 10.5px;
   line-height: 1.6;
   text-align: center;
@@ -1431,7 +1361,7 @@
   border-top: 1px solid var(--line-soft);
 }
 .auth__platforms > span {
-  color: #66748a;
+  color: #94a3b8;
   font-size: 10px;
   letter-spacing: 0.12em;
   text-align: center;
@@ -1462,7 +1392,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(11, 16, 24, 0.2), #0b1018);
+  background: #111, #0b1018);
 }
 .download-modal__badge {
   position: absolute;
@@ -1507,7 +1437,7 @@
 }
 .download-modal__meta span {
   display: block;
-  color: #66748a;
+  color: #94a3b8;
   font-size: 9px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -1530,7 +1460,7 @@
 }
 .download-modal__checksum {
   margin-top: 14px !important;
-  color: #5d6a80 !important;
+  color: #8b97ad !important;
   font-size: 9.5px !important;
   word-break: break-all;
 }
@@ -1560,16 +1490,12 @@
   border-left: 3px solid var(--red-bright);
   border-radius: 9px;
   background: rgba(16, 23, 36, 0.96);
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5);
   color: #dbe3ef;
   font-size: 12.5px;
   line-height: 1.55;
   pointer-events: auto;
-  backdrop-filter: blur(12px);
-  animation: toastIn 280ms var(--ease-out);
 }
 .toast.is-out {
-  animation: toastOut 200ms var(--ease) forwards;
 }
 .toast__icon {
   width: 17px;
@@ -1593,13 +1519,11 @@
 @keyframes toastIn {
   from {
     opacity: 0;
-    transform: translateX(24px);
   }
 }
 @keyframes toastOut {
   to {
     opacity: 0;
-    transform: translateX(24px);
   }
 }
 
@@ -1619,18 +1543,14 @@
   color: #cbd5e1;
   opacity: 0;
   visibility: hidden;
-  transform: translateY(10px);
-  transition:
     opacity 220ms var(--ease),
     transform 220ms var(--ease),
     visibility 220ms var(--ease),
     border-color 180ms var(--ease);
-  backdrop-filter: blur(10px);
 }
 .to-top.is-visible {
   opacity: 1;
   visibility: visible;
-  transform: none;
 }
 .to-top:hover {
   border-color: var(--red-bright);
@@ -1697,7 +1617,6 @@
   border: 1px solid var(--line);
   border-radius: 7px;
   color: #98a4b8;
-  transition:
     color 180ms var(--ease),
     border-color 180ms var(--ease),
     background-color 180ms var(--ease),
@@ -1707,7 +1626,6 @@
   color: #fff;
   border-color: var(--red-bright);
   background: rgba(220, 38, 38, 0.1);
-  transform: translateY(-2px);
 }
 .socials .icon {
   width: 17px;

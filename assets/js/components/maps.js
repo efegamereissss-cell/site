@@ -2,8 +2,8 @@ import { maps, modes } from '../data/maps.js';
 import { $, escapeHtml, icon } from '../utils.js';
 
 const accentMap = {
-  red: '#DC2626',
-  blue: '#2563EB',
+  red: '#EF4444',
+  blue: '#60A5FA',
   gold: '#F59E0B',
   cyan: '#22D3EE',
 };
