@@ -12,7 +12,7 @@ export const siteConfig = {
     tagline: 'İnsan kal. Kurt gibi savaş.',
     description:
       'Biyoteknolojiyle yeniden yazılmış bir savaşta tarafını seç. İnsan zekâsı mı, kurt içgüdüsü mü?',
-    publisher: 'Joygame',
+    publisher: 'BLOODFANG Entertainment',
     developer: 'Nova Forge Studios',
     ageRating: '18+',
     season: 'Sezon 4 · Kanlı Ay',

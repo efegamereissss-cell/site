@@ -1,8 +1,6 @@
 # BLOODFANG — Resmî Web Sitesi
 
-Joygame / Wolfteam portal yapısından ilham alan, koyu askeri-biyoteknoloji atmosferine sahip
-tamamen statik ve responsive bir oyun portalı. Tüm görseller yerel SVG olarak üretildi; hiçbir
-harici görsel bağımlılığı ya da kırık bağlantı yoktur.
+BLOODFANG resmî portalı. Koyu askeri-biyoteknoloji atmosferine sahip, tamamen statik ve responsive bir oyun portalı. Tüm görseller yerel SVG olarak üretildi; hiçbir harici görsel bağımlılığı ya da kırık bağlantı yoktur.
 
 ## Öne çıkanlar
 

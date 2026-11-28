@@ -178,6 +178,9 @@
   .version-item:nth-child(-n + 2) {
     border-bottom: 1px solid var(--line-soft);
   }
+  .install-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 @media (max-width: 760px) {
@@ -368,6 +371,9 @@
     letter-spacing: 0.05em;
   }
   .news-grid {
+    grid-template-columns: 1fr;
+  }
+  .install-steps {
     grid-template-columns: 1fr;
   }
   .news-card--featured {
