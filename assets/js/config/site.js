@@ -37,13 +37,13 @@ export const siteConfig = {
   server: {
     status: 'Çevrimiçi',
     region: 'EU-West · İstanbul',
-    players: 128450,
+    players: 1247,
     ping: 24,
   },
 
   stats: [
-    { value: 4.2, suffix: 'M', label: 'Kayıtlı Avcı' },
-    { value: 12, suffix: '', label: 'Savaş Haritası' },
+    { value: 1247, suffix: '', label: 'Kayıtlı Avcı' },
+    { value: 3, suffix: '', label: 'Savaş Haritası' },
     { value: 5, suffix: '', label: 'Kurt Sınıfı' },
     { value: 7, suffix: '', label: 'Özel Silah' },
   ],
