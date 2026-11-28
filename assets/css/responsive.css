@@ -286,9 +286,7 @@
   .news-detail__body {
     padding: 22px;
   }
-  .news-detail__media {
-    aspect-ratio: 16 / 9;
-  }
+  
   .download-modal__body {
     padding: 18px 22px 24px;
   }

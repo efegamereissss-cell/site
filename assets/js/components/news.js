@@ -17,11 +17,6 @@ function cardMarkup(item, index) {
     <article class="news-card ${featured ? 'news-card--featured' : ''}"
       tabindex="0" role="button" data-news-id="${escapeHtml(item.id)}"
       style="--d:${Math.min(index * 45, 220)}ms">
-      <div class="news-card__media">
-        <img src="${item.image}" alt="${escapeHtml(item.imageAlt)}" loading="${index < 2 ? 'eager' : 'lazy'}" />
-        <span class="news-card__cat">${categoryBadge(item.category)}</span>
-        ${featured ? `<span class="news-card__flag">${icon('bolt')} Öne çıkan</span>` : ''}
-      </div>
       <div class="news-card__body">
         <div class="news-card__meta">
           <span>${icon('calendar')} ${escapeHtml(item.date)}</span>
@@ -70,13 +65,6 @@ function openNewsItem(id) {
 
   content.innerHTML = `
     <article class="news-detail">
-      <div class="news-detail__media">
-        <img src="${item.image}" alt="${escapeHtml(item.imageAlt)}" />
-        <div class="news-detail__badges">
-          ${categoryBadge(item.category)}
-          <span class="badge badge--steel">${escapeHtml(item.tag || meta.label)}</span>
-        </div>
-      </div>
       <div class="news-detail__body">
         <div class="news-detail__meta">
           <span>${icon('calendar')} ${escapeHtml(item.date)}</span>

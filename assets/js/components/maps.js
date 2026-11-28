@@ -18,9 +18,6 @@ function mapCard(map, index) {
   const accent = accentMap[map.accent] || accentMap.red;
   return `
     <article class="map-card" style="--accent:${accent}">
-      <div class="map-card__bg">
-        <img src="${map.image}" alt="${escapeHtml(map.name)} haritası" loading="lazy" />
-      </div>
       <div class="map-card__top">
         <span class="map-card__index">HARİTA 0${index + 1}</span>
         <span class="map-card__size">${escapeHtml(map.size)}</span>

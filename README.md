@@ -71,8 +71,6 @@ vercel --prod
 ## İçerik güncelleme
 
 - Haberler: `assets/js/data/news.js`
-- Kurtlar: `assets/js/data/wolves.js`
-- Silahlar: `assets/js/data/weapons.js`
 - Haritalar ve modlar: `assets/js/data/maps.js`
 
 > Not: Hesap formları ve indirme butonu, backend/gerçek kurulum dosyası bağlanana kadar

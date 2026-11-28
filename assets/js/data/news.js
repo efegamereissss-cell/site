@@ -8,8 +8,6 @@ export const newsItems = [
     title: 'Kanlı Ay yükseldi: Sezon 4 resmen başladı',
     excerpt:
       'Gökyüzü kızıla döndüğünde avlanma saati başlar. Yeni sezonla birlikte Kanlı Ay haritası, sezonluk ödül yolu ve gece modu yayında.',
-    image: 'assets/img/news/bloodmoon.svg',
-    imageAlt: 'Kızıl ay altında harabe şehir silueti',
     featured: true,
     body: [
       'Kanlı Ay, Bloodfang evreninde kurtların güçlerinin zirveye ulaştığı tek zaman dilimi. Sezon 4 boyunca tüm haritalarda gece döngüsü aktif olacak ve kurt dönüşümleri %15 daha hızlı tetiklenecek.',
@@ -31,8 +29,6 @@ export const newsItems = [
     title: 'Yama 1.4.2: Silah dengesi ve ağ iyileştirmeleri',
     excerpt:
       'Zaitsev ve SZ-550 için hassasiyet ayarları, İki Tapınak’ta doğma noktası düzeltmeleri ve sunucu gecikmesinde belirgin iyileşme.',
-    image: 'assets/img/news/patch.svg',
-    imageAlt: 'Mavi holografik arayüz ve silah şemaları',
     featured: false,
     body: [
       'Topluluk geri bildirimlerini analiz ettikten sonra keskin nişancı sınıfında küçük ama etkili bir denge güncellemesi yayınlıyoruz. Zaitsev’in dürbün açma süresi 40 ms uzatıldı, SZ-550’nin yatay tepmesi azaltıldı.',
@@ -54,8 +50,6 @@ export const newsItems = [
     title: 'Buz Kurdu kampanyası: Donmuş izleri takip et',
     excerpt:
       'Sınırlı süreli kampanyada Buz Kurdu’nu kalıcı olarak aç, özel buz kristali kaplamalarını ve 7 günlük XP takviyesini kap.',
-    image: 'assets/img/news/campaign.svg',
-    imageAlt: 'Altın renkli kurt amblemi ve ışık huzmeleri',
     featured: false,
     body: [
       '25 Kasım – 9 Aralık tarihleri arasında düzenlenecek kampanyada üç görev zincirini tamamlayan her oyuncu Buz Kurdu sınıfını kalıcı olarak envanterine ekleyecek.',
@@ -77,8 +71,6 @@ export const newsItems = [
     title: 'Paiyen Laboratuvarı yeniden düzenlendi',
     excerpt:
       'Karanlık koridorlar daha okunabilir hale geldi, numune tanklarına yeni etkileşim alanları eklendi ve aydınlatma tamamen yenilendi.',
-    image: 'assets/img/maps/lab.svg',
-    imageAlt: 'Yeşil ışıklı terk edilmiş biyoteknoloji laboratuvarı',
     featured: false,
     body: [
       'Paiyen Laboratuvarı, Bloodfang’ın en eski haritalarından biri. Bu güncellemeyle birlikte haritanın üst katı yeniden açıldı ve kurt oyuncuları için alternatif bir tırmanma rotası eklendi.',
@@ -100,8 +92,6 @@ export const newsItems = [
     title: 'Kurt vs İnsan Kupası: 50.000 ₺ ödül havuzu',
     excerpt:
       '5v5 formatında düzenlenecek açık turnuvada kayıtlar başladı. Final maçları canlı olarak yayınlanacak.',
-    image: 'assets/img/news/arena.svg',
-    imageAlt: 'Kırmızı ışıklı arenada kurt ve insan siluetleri',
     featured: false,
     body: [
       'Kurt vs İnsan Kupası, 12 Aralık’ta başlıyor. Takımlar beşer oyuncudan oluşacak ve her turda taraf değiştirilecek. Toplam ödül havuzu 50.000 ₺.',
@@ -123,8 +113,6 @@ export const newsItems = [
     title: 'Uyku Modu hafta sonu boyunca 2x puan',
     excerpt:
       'Cuma 20:00’den Pazar 23:59’a kadar Uyku Modu’nda kazanılan tüm XP ve sezon puanları iki katına çıkıyor.',
-    image: 'assets/img/news/sleep.svg',
-    imageAlt: 'Mavi ay ışığında uyuyan kurt silueti',
     featured: false,
     body: [
       'Uyku Modu, Bloodfang’ın en sıra dışı deneyimi: kurtlar avlanmadan önce nefes alır, insanlar ise sessizce hazırlanır. Bu hafta sonu boyunca modda kazanılan tüm puanlar iki katına çıkıyor.',
