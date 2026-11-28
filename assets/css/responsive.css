@@ -1,0 +1,485 @@
+/* ============================================================
+   BLOODFANG — Duyarlı katman
+   ============================================================ */
+
+@media (max-width: 1240px) {
+  .wolves-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .wolf-card__media {
+    aspect-ratio: 4 / 4.4;
+  }
+  .scroll-cue {
+    display: none;
+  }
+}
+
+@media (max-width: 1180px) {
+  .main-nav {
+    display: none;
+  }
+  .hamburger {
+    display: inline-flex;
+  }
+  .header__inner {
+    justify-content: space-between;
+  }
+  .server-panel {
+    width: 268px;
+  }
+  .hero__content {
+    max-width: 720px;
+  }
+}
+
+@media (max-width: 1080px) {
+  .section {
+    padding: 86px 0;
+  }
+  .server-panel {
+    display: none;
+  }
+  .hero__content {
+    max-width: 780px;
+  }
+  .download-panel {
+    grid-template-columns: 1fr;
+    gap: 34px;
+    padding: 38px;
+  }
+  .weapon-row {
+    grid-template-columns: 78px minmax(150px, 0.9fr) minmax(280px, 1.6fr);
+  }
+  .weapon-row__ammo {
+    display: none;
+  }
+  .maps-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .map-card {
+    min-height: 420px;
+  }
+  .map-card__content {
+    padding: 18px;
+  }
+  .map-card__desc {
+    font-size: 11.5px;
+  }
+}
+
+@media (max-width: 960px) {
+  :root {
+    --header-h: 70px;
+  }
+  .header__login {
+    display: none;
+  }
+  .hero {
+    min-height: auto;
+    padding-top: calc(var(--header-h) + 80px);
+  }
+  .hero__bg img {
+    object-position: 68% 40%;
+  }
+  .hero__scrim {
+    background:
+      linear-gradient(90deg, rgba(5, 7, 11, 0.96) 0%, rgba(5, 7, 11, 0.68) 55%, rgba(5, 7, 11, 0.3) 100%),
+      linear-gradient(0deg, var(--bg) 0%, rgba(8, 10, 15, 0.5) 30%, transparent 62%),
+      linear-gradient(180deg, rgba(5, 7, 11, 0.8), transparent 40%);
+  }
+  .hero__inner {
+    padding-bottom: 18px;
+  }
+  .hero__title {
+    font-size: clamp(60px, 14vw, 120px);
+  }
+  .section-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    margin-bottom: 34px;
+  }
+  .section-head__right {
+    max-width: 560px;
+    padding-bottom: 0;
+  }
+  .section-title {
+    font-size: clamp(38px, 6vw, 54px);
+  }
+  .news-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .news-card--featured {
+    grid-column: span 2;
+    grid-row: auto;
+    min-height: 360px;
+  }
+  .wolves-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .wolf-card__media {
+    aspect-ratio: 3 / 3.6;
+  }
+  .maps-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .map-card {
+    min-height: 380px;
+  }
+  .map-card__desc {
+    font-size: 12.5px;
+    max-width: 520px;
+  }
+  .modes-grid {
+    grid-template-columns: 1fr;
+  }
+  .mode-card {
+    padding: 18px;
+  }
+  .weapon-row {
+    grid-template-columns: 66px 1fr;
+    gap: 16px;
+    padding: 16px 18px;
+  }
+  .weapon-row__stats {
+    grid-column: 1 / -1;
+    gap: 14px;
+    padding-top: 4px;
+    border-top: 1px solid var(--line-soft);
+  }
+  .weapon-row__icon {
+    padding-right: 14px;
+  }
+  .wolves-grid,
+  .weapons-list {
+    gap: 10px;
+  }
+  .footer__top {
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 32px;
+  }
+  .footer__brand {
+    grid-column: span 3;
+  }
+  .footer__brand > p {
+    max-width: 420px;
+  }
+  .footer__bottom {
+    justify-content: flex-start;
+  }
+  .version-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .version-item:nth-child(2) {
+    border-right: 0;
+  }
+  .version-item:nth-child(-n + 2) {
+    border-bottom: 1px solid var(--line-soft);
+  }
+}
+
+@media (max-width: 760px) {
+  .container {
+    padding-inline: 20px;
+  }
+  .section {
+    padding: 72px 0;
+  }
+  .news-section,
+  .maps-section,
+  .download-section {
+    padding-top: 72px;
+  }
+  .hero__actions {
+    gap: 10px;
+  }
+  .hero__actions .btn {
+    flex: 1;
+    min-width: 160px;
+    padding-inline: 18px;
+  }
+  .hero__platforms {
+    gap: 12px;
+  }
+  .hero__stats {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 18px;
+    padding-bottom: 20px;
+  }
+  .hero-stat:nth-child(3) {
+    padding-left: 0;
+  }
+  .hero-stat:nth-child(3)::before {
+    display: none;
+  }
+  .hero-stat:nth-child(-n + 2) {
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+  }
+  .ticker {
+    height: 42px;
+  }
+  .ticker__label {
+    padding: 0 14px;
+    font-size: 11px;
+    gap: 6px;
+  }
+  .news-grid {
+    gap: 14px;
+  }
+  .news-card--featured {
+    min-height: 330px;
+  }
+  .news-card--featured .news-card__body {
+    padding: 20px;
+  }
+  .news-card--featured .news-card__title {
+    font-size: 28px;
+  }
+  .arsenal-switch {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .arsenal-switch__hint {
+    display: none;
+  }
+  .tabs--arsenal {
+    width: 100%;
+  }
+  .tabs--arsenal .tab {
+    flex: 1;
+    padding: 11px 16px;
+  }
+  .download-panel {
+    padding: 26px 22px;
+    gap: 26px;
+  }
+  .download-panel__actions .btn {
+    flex: 1;
+  }
+  .requirements {
+    padding: 18px;
+    overflow-x: auto;
+  }
+  .requirements__table {
+    min-width: 440px;
+  }
+  .footer__top {
+    grid-template-columns: 1fr 1fr;
+  }
+  .footer__brand {
+    grid-column: span 2;
+  }
+  .footer__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footer__watermark {
+    bottom: -20px;
+  }
+  .modal {
+    padding: 12px;
+  }
+  .modal__dialog {
+    max-height: 92vh;
+  }
+  .auth {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+  .auth__intro {
+    display: none;
+  }
+  .auth__form {
+    padding: 30px 22px 24px;
+  }
+  .news-detail__body {
+    padding: 22px;
+  }
+  .news-detail__media {
+    aspect-ratio: 16 / 9;
+  }
+  .download-modal__body {
+    padding: 18px 22px 24px;
+  }
+  .toast-region {
+    right: 16px;
+    bottom: 78px;
+  }
+  .to-top {
+    right: 16px;
+    bottom: 16px;
+  }
+}
+
+@media (max-width: 620px) {
+  .header__cta {
+    display: none;
+  }
+  .brand__text {
+    font-size: 22px;
+  }
+  .hero {
+    padding-top: calc(var(--header-h) + 56px);
+  }
+  .hero__kicker {
+    gap: 8px;
+    font-size: 9px;
+    letter-spacing: 0.14em;
+  }
+  .hero__kicker-sep,
+  .hero__kicker span:last-child {
+    display: none;
+  }
+  .hero__title {
+    font-size: clamp(58px, 17vw, 92px);
+    margin-bottom: 12px;
+  }
+  .hero__tagline {
+    font-size: 21px;
+  }
+  .hero__desc {
+    font-size: 13.5px;
+  }
+  .hero__actions {
+    flex-direction: column;
+  }
+  .hero__actions .btn {
+    width: 100%;
+    min-width: 0;
+  }
+  .hero__platforms > span:nth-child(2) {
+    display: none;
+  }
+  .hero-stat__label {
+    font-size: 8.5px;
+    letter-spacing: 0.1em;
+  }
+  .tabs {
+    width: 100%;
+  }
+  .tabs .tab {
+    flex: 1;
+    padding-inline: 10px;
+    font-size: 10.8px;
+    letter-spacing: 0.05em;
+  }
+  .news-grid {
+    grid-template-columns: 1fr;
+  }
+  .news-card--featured {
+    grid-column: span 1;
+    min-height: 300px;
+  }
+  .news-card--featured .news-card__title {
+    font-size: 26px;
+  }
+  .news-card__title {
+    font-size: 21px;
+  }
+  .wolves-grid {
+    grid-template-columns: 1fr;
+  }
+  .wolf-card__media {
+    aspect-ratio: 3 / 3.2;
+  }
+  .wolf-card__desc {
+    -webkit-line-clamp: 4;
+  }
+  .weapon-row {
+    grid-template-columns: 52px 1fr;
+    gap: 14px;
+  }
+  .weapon-row__name {
+    font-size: 22px;
+  }
+  .weapon-row__stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px 18px;
+  }
+  .weapon-row__icon {
+    height: 46px;
+    padding-right: 10px;
+  }
+  .map-card {
+    min-height: 340px;
+  }
+  .map-card__name {
+    font-size: 32px;
+  }
+  .map-card__desc {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .map-card__players {
+    margin-left: 0;
+  }
+  .modes-block {
+    margin-top: 44px;
+  }
+  .modes-block__head {
+    flex-direction: column;
+    gap: 6px;
+  }
+  .version-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .download-panel__actions {
+    flex-direction: column;
+  }
+  .download-panel__actions .btn {
+    width: 100%;
+  }
+  .footer__top {
+    gap: 26px 20px;
+  }
+  .footer__col h3 {
+    margin-bottom: 12px;
+  }
+  .footer__brand .newsletter {
+    max-width: 100%;
+  }
+  .footer__legal {
+    gap: 10px 14px;
+  }
+  .download-modal__meta {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .download-modal__body h2 {
+    font-size: 30px;
+  }
+  .auth__form .tabs .tab {
+    font-size: 11px;
+    padding-inline: 6px;
+  }
+  .news-detail__title {
+    font-size: 27px;
+  }
+  .news-detail__text {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 400px) {
+  .hero__title {
+    font-size: 54px;
+  }
+  .hero__stats {
+    gap: 14px;
+  }
+  .hero-stat__value {
+    font-size: 25px;
+  }
+  .ticker__label span:last-child {
+    display: none;
+  }
+  .requirements__table {
+    min-width: 400px;
+  }
+}

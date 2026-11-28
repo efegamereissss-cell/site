@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Uyku Modu: gece manzarası">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#04060d"/><stop offset=".55" stop-color="#0b1424"/><stop offset="1" stop-color="#05070c"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#93C5FD" stop-opacity=".4"/><stop offset=".5" stop-color="#2563EB" stop-opacity=".1"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moon" cx="40%" cy="35%" r="65%">
+      <stop offset="0" stop-color="#EFF6FF"/><stop offset=".6" stop-color="#BFDBFE"/><stop offset="1" stop-color="#60A5FA"/>
+    </radialGradient>
+    <linearGradient id="dune" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141e2e"/><stop offset="1" stop-color="#070b12"/>
+    </linearGradient>
+    <linearGradient id="vig" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#04060a" stop-opacity=".55"/><stop offset=".5" stop-color="#04060a" stop-opacity="0"/><stop offset="1" stop-color="#04060a" stop-opacity=".92"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="20"/></filter>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="noise"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3"/><feColorMatrix type="saturate" values="0"/></filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <g fill="#CBD5E1" opacity=".45">
+    <circle cx="120" cy="90" r="1.2"/><circle cx="240" cy="160" r="1"/><circle cx="360" cy="70" r="1.3"/>
+    <circle cx="520" cy="130" r="1"/><circle cx="700" cy="70" r="1.2"/><circle cx="660" cy="210" r="1"/>
+  </g>
+
+  <circle cx="580" cy="160" r="260" fill="url(#halo)"/>
+  <circle cx="580" cy="160" r="80" fill="url(#moon)"/>
+  <circle cx="548" cy="140" r="12" fill="#93C5FD" opacity=".3"/>
+  <circle cx="606" cy="184" r="18" fill="#93C5FD" opacity=".25"/>
+
+  <!-- bulutlar -->
+  <g filter="url(#blur)" opacity=".5">
+    <ellipse cx="380" cy="200" rx="280" ry="24" fill="#1e3a5f"/>
+    <ellipse cx="640" cy="240" rx="260" ry="20" fill="#1e293b"/>
+  </g>
+
+  <!-- tepeler -->
+  <path d="M0 360 Q140 300 300 350 Q460 400 620 340 Q730 300 800 340 L800 500 L0 500 Z" fill="url(#dune)"/>
+  <path d="M0 410 Q200 360 380 410 Q560 460 800 400 L800 500 L0 500 Z" fill="#080d14"/>
+
+  <!-- uyuyan kurt silueti -->
+  <g transform="translate(300 350)" fill="#04070b">
+    <path d="M0 70 Q10 42 44 38 Q68 22 100 32 Q130 26 152 42 Q180 44 190 66 Q198 82 180 88 L20 90 Q-6 88 0 70 Z"/>
+    <path d="M100 32 L106 12 L120 30 Z"/><path d="M126 30 L138 14 L142 34 Z"/>
+    <path d="M0 68 Q-16 82 4 90 L40 90 Q16 84 20 70 Z"/>
+  </g>
+  <g stroke="#0a1018" stroke-width="2" opacity=".8">
+    <path d="M330 410 Q340 390 352 410" fill="none"/>
+  </g>
+
+  <g filter="url(#glow)" fill="#93C5FD">
+    <circle cx="200" cy="300" r="1.6" opacity=".7"/><circle cx="420" cy="330" r="1.4" opacity=".5"/>
+    <circle cx="620" cy="380" r="1.8" opacity=".5"/><circle cx="500" cy="280" r="1.2" opacity=".6"/>
+  </g>
+
+  <g filter="url(#blur)" opacity=".4">
+    <ellipse cx="380" cy="420" rx="400" ry="40" fill="#1e293b"/>
+  </g>
+
+  <rect width="800" height="500" fill="url(#vig)"/>
+  <rect width="800" height="500" filter="url(#noise)" opacity=".06"/>
+</svg>

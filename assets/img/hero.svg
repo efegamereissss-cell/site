@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Kanlı ay altında harabe biyoteknoloji tesisi">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#04060b"/>
+      <stop offset=".38" stop-color="#080d18"/>
+      <stop offset=".62" stop-color="#171020"/>
+      <stop offset=".72" stop-color="#2a1219"/>
+      <stop offset="1" stop-color="#090c12"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#151b26"/>
+      <stop offset=".18" stop-color="#0c1119"/>
+      <stop offset="1" stop-color="#04060a"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#F87171" stop-opacity=".55"/>
+      <stop offset=".35" stop-color="#DC2626" stop-opacity=".28"/>
+      <stop offset=".7" stop-color="#7F1D1D" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#7F1D1D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moonBody" cx="38%" cy="32%" r="70%">
+      <stop offset="0" stop-color="#FCA5A5"/>
+      <stop offset=".4" stop-color="#EF4444"/>
+      <stop offset=".8" stop-color="#B91C1C"/>
+      <stop offset="1" stop-color="#7F1D1D"/>
+    </radialGradient>
+    <linearGradient id="beamA" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#60A5FA" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#60A5FA" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beamB" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#F87171" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#F87171" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="vig" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#04060b" stop-opacity=".85"/>
+      <stop offset=".3" stop-color="#04060b" stop-opacity=".1"/>
+      <stop offset=".75" stop-color="#04060b" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#04060b" stop-opacity=".92"/>
+    </linearGradient>
+    <linearGradient id="sideFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#04060b" stop-opacity=".92"/>
+      <stop offset=".42" stop-color="#04060b" stop-opacity=".45"/>
+      <stop offset=".75" stop-color="#04060b" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur18"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="blur42"><feGaussianBlur stdDeviation="42"/></filter>
+    <filter id="blur6"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="noise">
+      <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <pattern id="rain" width="26" height="180" patternUnits="userSpaceOnUse" patternTransform="rotate(12)">
+      <line x1="0" y1="0" x2="0" y2="34" stroke="#9FB3D1" stroke-width="1" opacity=".35"/>
+      <line x1="18" y1="70" x2="18" y2="96" stroke="#9FB3D1" stroke-width=".8" opacity=".22"/>
+    </pattern>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+
+  <!-- yıldızlar -->
+  <g fill="#C7D6EE">
+    <circle cx="220" cy="120" r="1.4" opacity=".5"/><circle cx="420" cy="210" r="1" opacity=".35"/>
+    <circle cx="640" cy="86" r="1.6" opacity=".45"/><circle cx="880" cy="170" r="1" opacity=".3"/>
+    <circle cx="1120" cy="90" r="1.3" opacity=".4"/><circle cx="1700" cy="120" r="1" opacity=".35"/>
+    <circle cx="1560" cy="430" r="1.2" opacity=".3"/><circle cx="760" cy="330" r="1" opacity=".25"/>
+    <circle cx="300" cy="360" r="1.2" opacity=".22"/><circle cx="1300" cy="180" r="1.4" opacity=".35"/>
+  </g>
+
+  <!-- ay halesi -->
+  <circle cx="1470" cy="256" r="360" fill="url(#moonGlow)"/>
+  <circle cx="1470" cy="256" r="205" fill="#7F1D1D" opacity=".18" filter="url(#blur42)"/>
+
+  <!-- kanlı ay -->
+  <circle cx="1470" cy="256" r="128" fill="url(#moonBody)"/>
+  <g fill="#7F1D1D" opacity=".3" filter="url(#blur6)">
+    <ellipse cx="1428" cy="220" rx="26" ry="20"/>
+    <ellipse cx="1516" cy="296" rx="34" ry="24"/>
+    <ellipse cx="1452" cy="330" rx="16" ry="13"/>
+    <ellipse cx="1536" cy="204" rx="14" ry="11"/>
+    <ellipse cx="1400" cy="290" rx="10" ry="8"/>
+  </g>
+  <circle cx="1470" cy="256" r="128" fill="none" stroke="#FCA5A5" stroke-opacity=".25"/>
+
+  <!-- bulutlar -->
+  <g filter="url(#blur18)">
+    <ellipse cx="1250" cy="330" rx="420" ry="46" fill="#2b1520" opacity=".75"/>
+    <ellipse cx="1620" cy="400" rx="380" ry="38" fill="#241322" opacity=".7"/>
+    <ellipse cx="1040" cy="250" rx="300" ry="26" fill="#1d1424" opacity=".6"/>
+    <ellipse cx="700" cy="420" rx="480" ry="32" fill="#141a26" opacity=".55"/>
+  </g>
+
+  <!-- arama ışıkları -->
+  <g opacity=".8">
+    <path d="M1180 700 L980 40 L1060 40 L1250 700 Z" fill="url(#beamA)"/>
+    <path d="M1250 700 L1440 90 L1500 90 L1330 700 Z" fill="url(#beamB)"/>
+    <path d="M1700 700 L1620 140 L1660 140 L1780 700 Z" fill="url(#beamA)" opacity=".6"/>
+  </g>
+
+  <!-- uzak şehir silueti -->
+  <g fill="#070a11">
+    <path d="M0 690 L0 620 L60 620 L60 590 L112 590 L112 640 L176 640 L176 570 L214 570 L214 612 L286 612 L286 540 L318 540 L318 596 L392 596 L392 630 L470 630 L470 556 L512 556 L512 604 L580 604 L580 648 L640 648 L640 600 L700 600 L700 660 L0 660 Z"/>
+    <path d="M760 660 L760 600 L812 600 L812 552 L860 516 L908 552 L908 610 L966 610 L966 566 L1020 566 L1020 620 L1080 620 L1080 660 Z"/>
+    <path d="M1560 660 L1560 612 L1610 612 L1610 566 L1650 566 L1650 614 L1716 614 L1716 580 L1760 580 L1760 620 L1830 620 L1830 660 Z"/>
+  </g>
+
+  <!-- tesis silueti -->
+  <g fill="#080c14" stroke="#1a2434" stroke-width="1">
+    <path d="M1010 700 L1010 470 L1056 470 L1056 420 L1104 420 L1104 470 L1140 470 L1140 540 L1190 540 L1190 380 L1236 380 L1236 330 L1252 330 L1252 380 L1300 380 L1300 470 L1340 470 L1340 430 L1396 430 L1396 470 L1440 470 L1440 520 L1500 520 L1500 440 L1544 440 L1544 396 L1592 396 L1592 440 L1640 440 L1640 700 Z"/>
+    <rect x="1160" y="300" width="18" height="120"/>
+    <rect x="1166" y="260" width="6" height="46" fill="#080c14"/>
+  </g>
+  <g fill="#F87171" opacity=".65" filter="url(#glow)">
+    <circle cx="1096" cy="360" r="3"/><circle cx="1200" cy="416" r="3"/><circle cx="1258" cy="300" r="3"/>
+    <circle cx="1360" cy="466" r="2.5"/><circle cx="1520" cy="470" r="3"/><circle cx="1610" cy="426" r="2.5"/>
+  </g>
+  <g fill="#93C5FD" opacity=".35">
+    <rect x="1152" y="500" width="10" height="120"/><rect x="1178" y="500" width="10" height="120"/>
+    <rect x="1310" y="492" width="8" height="150"/><rect x="1460" y="548" width="8" height="110"/>
+  </g>
+  <g fill="#0b1119">
+    <rect x="1080" y="470" width="120" height="230"/>
+    <rect x="1420" y="470" width="90" height="230"/>
+  </g>
+
+  <!-- zemin -->
+  <rect y="680" width="1920" height="400" fill="url(#ground)"/>
+  <g stroke="#1e2839" stroke-width="1" opacity=".5">
+    <path d="M0 760 L1920 720"/><path d="M0 840 L1920 790"/><path d="M0 940 L1920 880"/>
+    <path d="M180 1080 L700 690"/><path d="M700 1080 L990 690"/><path d="M1250 1080 L1240 690"/><path d="M1750 1080 L1520 690"/>
+  </g>
+  <!-- ıslak yansımalar -->
+  <g filter="url(#blur18)" opacity=".45">
+    <rect x="1160" y="700" width="90" height="360" fill="#7F1D1D"/>
+    <rect x="1400" y="700" width="50" height="300" fill="#F87171" opacity=".6"/>
+    <rect x="950" y="700" width="40" height="260" fill="#1D4ED8" opacity=".5"/>
+    <rect x="600" y="720" width="26" height="240" fill="#DC2626" opacity=".35"/>
+  </g>
+
+  <!-- uzak sis -->
+  <g filter="url(#blur42)" opacity=".55">
+    <ellipse cx="850" cy="700" rx="620" ry="50" fill="#1e293b"/>
+    <ellipse cx="1500" cy="720" rx="520" ry="44" fill="#2a1a22"/>
+    <ellipse cx="300" cy="760" rx="480" ry="46" fill="#18202e"/>
+  </g>
+
+  <!-- ön plan: enkaz ve çit -->
+  <g fill="#05080e">
+    <path d="M0 900 L0 780 L70 800 L120 760 L210 792 L290 756 L360 806 L420 840 L520 820 L600 900 L660 1080 L0 1080 Z"/>
+    <path d="M1920 880 L1920 760 L1840 790 L1770 750 L1690 792 L1600 762 L1510 812 L1440 850 L1340 830 L1260 910 L1200 1080 L1920 1080 Z"/>
+  </g>
+  <g stroke="#0b1220" stroke-width="7" stroke-linecap="round">
+    <path d="M240 900 L238 700 M300 906 L302 686 M360 912 L366 700" fill="none"/>
+    <path d="M240 720 L360 724 M240 790 L362 794"/>
+    <path d="M1600 900 L1596 716 M1656 902 L1652 700 M1712 900 L1710 720"/>
+    <path d="M1596 748 L1712 744 M1596 820 L1712 818"/>
+  </g>
+  <g stroke="#0a1018" stroke-width="6" stroke-linecap="round" fill="none">
+    <path d="M120 880 Q140 760 100 690 Q90 650 60 620 M100 700 Q60 690 30 660 M110 740 Q70 730 40 706"/>
+    <path d="M1840 900 Q1820 790 1860 720 Q1874 680 1900 650 M1850 760 Q1890 740 1910 710"/>
+  </g>
+
+  <!-- kurt sürüsü silueti (u.fuk) -->
+  <g fill="#03050a" opacity=".9" transform="translate(560 660) scale(.8)">
+    <path d="M0 40 L8 22 L18 26 L26 14 L38 8 L46 -10 L50 4 L48 16 L58 22 L64 34 L76 36 L78 44 L44 46 L36 40 L22 46 L8 46 Z"/>
+  </g>
+  <g fill="#03050a" opacity=".7" transform="translate(660 668) scale(.55)">
+    <path d="M0 40 L8 22 L18 26 L26 14 L38 8 L46 -10 L50 4 L48 16 L58 22 L64 34 L76 36 L78 44 L44 46 L36 40 L22 46 L8 46 Z"/>
+  </g>
+
+  <!-- atmosferik parçacıklar -->
+  <g filter="url(#glow)">
+    <circle cx="900" cy="560" r="2" fill="#F87171" opacity=".8"/>
+    <circle cx="1020" cy="500" r="1.4" fill="#FCA5A5" opacity=".6"/>
+    <circle cx="1240" cy="610" r="1.8" fill="#F87171" opacity=".65"/>
+    <circle cx="1360" cy="540" r="1.2" fill="#FCA5A5" opacity=".5"/>
+    <circle cx="1580" cy="660" r="2.2" fill="#F87171" opacity=".55"/>
+    <circle cx="760" cy="640" r="1.6" fill="#93C5FD" opacity=".5"/>
+    <circle cx="1120" cy="720" r="1.4" fill="#F87171" opacity=".45"/>
+    <circle cx="1700" cy="600" r="1.8" fill="#FCA5A5" opacity=".4"/>
+  </g>
+
+  <!-- yağmur -->
+  <rect width="1920" height="1080" fill="url(#rain)" opacity=".16"/>
+
+  <!-- HUD çerçeve -->
+  <g stroke="#94A3B8" stroke-opacity=".16" fill="none">
+    <path d="M64 150 L64 64 L150 64"/><path d="M1856 150 L1856 64 L1770 64"/>
+    <path d="M64 930 L64 1016 L150 1016"/><path d="M1856 930 L1856 1016 L1770 1016"/>
+    <path d="M780 1016 L1140 1016" stroke-dasharray="1 9"/>
+  </g>
+
+  <rect width="1920" height="1080" fill="url(#vig)"/>
+  <rect width="1100" height="1080" fill="url(#sideFade)"/>
+  <rect width="1920" height="1080" filter="url(#noise)" opacity=".05"/>
+</svg>

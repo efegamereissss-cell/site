@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLOODFANG — Resmî Portal | İnsan kal. Kurt gibi savaş.</title>
+  <meta name="description" content="BLOODFANG resmî web sitesi. Kurtlar, silahlar, haritalar, sezon haberleri ve PC indirme. Joygame evreninde tarafını seç." />
+  <meta name="theme-color" content="#080A0F" />
+  <meta property="og:title" content="BLOODFANG — Resmî Portal" />
+  <meta property="og:description" content="İnsan kal. Kurt gibi savaş. Sezon 4: Kanlı Ay başladı." />
+  <meta property="og:image" content="assets/img/hero.svg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="assets/css/fonts.css" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/sections.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+
+  <!-- İkon kütüphanesi -->
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h16m0 0-6-6m6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 20V4m0 0-6 6m6-6 6 6"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12.5 5.5 5.5L20 6.5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.5l3.5 2"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-wolf" viewBox="0 0 24 24"><path d="M5 8 4.5 2.5 9 5.5h6l4.5-3L19 8l1.5 5-3 4-2 4-3.5-2.5L8.5 21l-2-4-3-4z"/><path d="M9 10.5h1.5M13.5 10.5H15M12 15l-1.5 1.5h3z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5.5c0 4.4 3 7.6 7 9.5 4-1.9 7-5.1 7-9.5V6z"/><path d="M12 7.5v6"/></symbol>
+    <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2v20M4 6.5l16 11M20 6.5l-16 11M12 6l-2.5-2M12 6l2.5-2M12 18l-2.5 2M12 18l2.5 2"/></symbol>
+    <symbol id="i-ghost" viewBox="0 0 24 24"><path d="M5 20V11a7 7 0 0 1 14 0v9l-2.5-1.8L14 20l-2-1.8L10 20l-2.5-1.8z"/><path d="M9.5 10h.01M14.5 10h.01"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H12z"/></symbol>
+    <symbol id="i-skull" viewBox="0 0 24 24"><path d="M12 2.5c-4.4 0-7.5 3.2-7.5 7.3 0 2.5 1.1 4.2 2.5 5.4v3.3h10v-3.3c1.4-1.2 2.5-2.9 2.5-5.4 0-4.1-3.1-7.3-7.5-7.3Z"/><circle cx="9" cy="10" r="1.4"/><circle cx="15" cy="10" r="1.4"/><path d="M10 21v-3M14 21v-3"/></symbol>
+    <symbol id="i-versus" viewBox="0 0 24 24"><path d="M3 4l7 8-7 8h4l7-8-7-8H3ZM21 4l-7 8 7 8h-4l-7-8 7-8h4Z"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="i-paw" viewBox="0 0 24 24"><ellipse cx="6" cy="9" rx="2" ry="2.8"/><ellipse cx="18" cy="9" rx="2" ry="2.8"/><ellipse cx="10" cy="5.5" rx="2" ry="2.9"/><ellipse cx="14" cy="5.5" rx="2" ry="2.9"/><path d="M12 12c-3 0-5.5 2.2-5.5 4.6 0 1.8 1.6 2.9 3.4 2.4 1.3-.4 2.9-.4 4.2 0 1.8.5 3.4-.6 3.4-2.4C17.5 14.2 15 12 12 12Z"/></symbol>
+    <symbol id="i-windows" viewBox="0 0 24 24"><path d="M3 5.5 10.5 4.4v7.1H3zM11.8 4.2 21 3v8.5h-9.2zM3 12.8h7.5v7.1L3 18.8zM11.8 12.8H21V21l-9.2-1.3z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="2"/><path d="M15.5 5.5v-1a2 2 0 0 0-2-2h-9a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2.5 20h19z"/><path d="M12 9v5M12 17h.01"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01M11 7.5h6M11 16.5h6"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-discord" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M19.6 5.6A17 17 0 0 0 15.4 4l-.3.6a13 13 0 0 0-6.2 0L8.6 4a17 17 0 0 0-4.2 1.6C1.7 9.5 1 13.3 1.4 17a17 17 0 0 0 5.2 2.6l1.1-1.8c-.6-.2-1.2-.5-1.8-.9l.4-.3a12 12 0 0 0 11.4 0l.4.3c-.6.4-1.2.7-1.8.9l1.1 1.8A17 17 0 0 0 22.6 17c.5-4.3-.7-8.1-3-11.4ZM8.7 14.8c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.9.9 1.8 2c0 1.1-.8 2-1.8 2Zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.9.9 1.8 2c0 1.1-.8 2-1.8 2Z"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M22.5 7.2a3 3 0 0 0-2.1-2.1C18.6 4.6 12 4.6 12 4.6s-6.6 0-8.4.5A3 3 0 0 0 1.5 7.2C1 9 1 12 1 12s0 3 .5 4.8a3 3 0 0 0 2.1 2.1c1.8.5 8.4.5 8.4.5s6.6 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15 23 12 23 12s0-3-.5-4.8ZM9.8 15.3V8.7l5.7 3.3-5.7 3.3Z"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M17.7 3h3.3l-7.2 8.2L22.2 21h-6.6l-5.2-6.4L4.5 21H1.2l7.7-8.8L1.6 3h6.8l4.7 5.9L17.7 3Zm-1.2 16.1h1.8L7.5 4.8H5.6l10.9 14.3Z"/></symbol>
+    <symbol id="i-twitch" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M4.3 2 2.5 6.6v13.1h4.4V22h2.5l2.4-2.3h3.6L21.5 14V2H4.3Zm15.3 11.1-2.9 2.8h-4.5L9.8 18v-2.1H6.1V4h13.5v9.1ZM16.5 7h-1.9v5h1.9V7Zm-5.1 0H9.5v5h1.9V7Z"/></symbol>
+    <symbol id="i-steam" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 2a10 10 0 0 0-10 9.7l5.3 2.2a2.8 2.8 0 0 1 1.6-.5h.2l2.4-3.4v-.1a3.8 3.8 0 1 1 3.8 3.8h-.1l-3.4 2.4v.2a2.9 2.9 0 0 1-5.7.4L2.4 15A10 10 0 1 0 12 2Zm-5.7 13.1-1.2-.5a2.2 2.2 0 0 0 4-.4 2.2 2.2 0 0 0-2.8-2.7l1.3.5a1.6 1.6 0 1 1-1.3 3.1Zm8.2-3.4a2.5 2.5 0 1 0 0-5.1 2.5 2.5 0 0 0 0 5.1Zm0-.9a1.7 1.7 0 1 0 0-3.3 1.7 1.7 0 0 0 0 3.3Z"/></symbol>
+  </svg>
+
+  <div class="page-progress" aria-hidden="true"><span id="page-progress-bar"></span></div>
+
+  <!-- ÜST BAR -->
+  <header class="site-header" id="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="#anasayfa" aria-label="Bloodfang ana sayfa">
+        <img class="brand__mark" src="assets/img/logo.svg" alt="" width="40" height="40" />
+        <span class="brand__text">BLOOD<em>FANG</em></span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Ana menü">
+        <span class="nav-indicator" id="nav-indicator" aria-hidden="true"></span>
+        <a class="nav-link is-active" href="#anasayfa" data-nav="anasayfa">Ana Sayfa</a>
+        <a class="nav-link" href="#haberler" data-nav="haberler">Haberler</a>
+        <a class="nav-link" href="#cephanelik" data-nav="cephanelik">Kurtlar &amp; Silahlar</a>
+        <a class="nav-link" href="#haritalar" data-nav="haritalar">Haritalar</a>
+        <a class="nav-link" href="#indir" data-nav="indir">İndir</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="btn btn--ghost btn--sm header__login" type="button" data-auth="login">
+          <svg class="icon"><use href="#i-user"></use></svg>
+          Giriş / Kayıt
+        </button>
+        <button class="btn btn--primary btn--sm header__cta" type="button" data-download>
+          <svg class="icon"><use href="#i-download"></use></svg>
+          HEMEN İNDİR
+        </button>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <nav aria-label="Mobil menü">
+        <a class="mobile-nav__link is-active" href="#anasayfa" data-nav="anasayfa"><span>01</span> Ana Sayfa</a>
+        <a class="mobile-nav__link" href="#haberler" data-nav="haberler"><span>02</span> Haberler</a>
+        <a class="mobile-nav__link" href="#cephanelik" data-nav="cephanelik"><span>03</span> Kurtlar &amp; Silahlar</a>
+        <a class="mobile-nav__link" href="#haritalar" data-nav="haritalar"><span>04</span> Haritalar</a>
+        <a class="mobile-nav__link" href="#indir" data-nav="indir"><span>05</span> İndir</a>
+      </nav>
+      <div class="mobile-nav__actions">
+        <button class="btn btn--outline" type="button" data-auth="login">Giriş Yap</button>
+        <button class="btn btn--primary" type="button" data-download>
+          <svg class="icon"><use href="#i-download"></use></svg> HEMEN İNDİR
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="anasayfa" data-section="anasayfa">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="assets/img/hero.svg" alt="" fetchpriority="high" />
+      </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+      <div class="hero__spot" id="hero-spot" aria-hidden="true"></div>
+      <div class="hero__vignette" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <div class="hero__kicker" data-reveal>
+            <span class="live-dot" aria-hidden="true"></span>
+            <span data-config="season">Sezon 4 · Kanlı Ay</span>
+            <span class="hero__kicker-sep" aria-hidden="true"></span>
+            <span>Joygame Resmî Portal</span>
+          </div>
+
+          <h1 class="hero__title" data-reveal style="--delay:.06s">
+            <span class="hero__title-main">BLOOD</span><span class="hero__title-accent">FANG</span>
+          </h1>
+
+          <p class="hero__tagline" data-reveal style="--delay:.12s">İnsan kal. <span>Kurt gibi savaş.</span></p>
+          <p class="hero__desc" data-reveal style="--delay:.18s">
+            Biyoteknolojiyle yeniden yazılmış bir savaşta tarafını seç. İnsan zekâsı mı,
+            kurt içgüdüsü mü? Av başladı.
+          </p>
+
+          <div class="hero__actions" data-reveal style="--delay:.24s">
+            <button class="btn btn--primary btn--lg" type="button" data-download>
+              <svg class="icon"><use href="#i-download"></use></svg>
+              HEMEN İNDİR
+            </button>
+            <button class="btn btn--glass btn--lg" type="button" data-play>
+              <svg class="icon"><use href="#i-play"></use></svg>
+              HEMEN OYNA
+            </button>
+          </div>
+
+          <div class="hero__platforms" data-reveal style="--delay:.3s">
+            <span><svg class="icon"><use href="#i-windows"></use></svg> Windows PC</span>
+            <span><svg class="icon"><use href="#i-steam"></use></svg> Steam</span>
+            <span class="hero__rating">18+</span>
+            <span class="hero__free">Ücretsiz Oyna</span>
+          </div>
+        </div>
+
+        <aside class="server-panel" data-reveal style="--delay:.36s" aria-label="Sunucu durumu">
+          <div class="server-panel__head">
+            <span class="server-panel__title"><svg class="icon"><use href="#i-server"></use></svg> Sunucu Durumu</span>
+            <span class="status-pill" data-config="status">Çevrimiçi</span>
+          </div>
+          <div class="server-panel__row">
+            <span>Aktif Avcı</span>
+            <strong data-config="players">128.450</strong>
+          </div>
+          <div class="server-panel__bars" aria-hidden="true">
+            <span style="--h:42%"></span><span style="--h:58%"></span><span style="--h:47%"></span>
+            <span style="--h:72%"></span><span style="--h:64%"></span><span style="--h:86%"></span>
+            <span style="--h:78%"></span><span style="--h:94%"></span><span style="--h:88%"></span>
+            <span style="--h:100%"></span><span style="--h:82%"></span><span style="--h:91%"></span>
+          </div>
+          <div class="server-panel__foot">
+            <span><svg class="icon"><use href="#i-target"></use></svg> <span data-config="region">EU-West · İstanbul</span></span>
+            <span><span data-config="ping">24</span> ms</span>
+          </div>
+          <div class="server-panel__corner" aria-hidden="true"></div>
+        </aside>
+      </div>
+
+      <div class="container">
+        <div class="hero__stats" id="hero-stats" aria-label="Oyun istatistikleri"></div>
+      </div>
+
+      <a class="scroll-cue" href="#haberler" aria-label="Haberler bölümüne kaydır">
+        <span>Keşfet</span>
+        <span class="scroll-cue__line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker" aria-label="Son dakika haberleri">
+      <div class="ticker__label"><span class="live-dot live-dot--sm" aria-hidden="true"></span> SON DAKİKA</div>
+      <div class="ticker__viewport">
+        <div class="ticker__track">
+          <span>Yama 1.4.2 yayında — silah dengesi ve 128 tick sunucular</span>
+          <span class="ticker__sep" aria-hidden="true">◆</span>
+          <span>Kanlı Ay sezonu başladı — sezonluk ödül yolu açıldı</span>
+          <span class="ticker__sep" aria-hidden="true">◆</span>
+          <span>Kurt vs İnsan Kupası kayıtları açık — 50.000 ₺ ödül havuzu</span>
+          <span class="ticker__sep" aria-hidden="true">◆</span>
+          <span>Buz Kurdu kampanyası 9 Aralık'a kadar sürüyor</span>
+          <span class="ticker__sep" aria-hidden="true">◆</span>
+          <span>Yama 1.4.2 yayında — silah dengesi ve 128 tick sunucular</span>
+          <span class="ticker__sep" aria-hidden="true">◆</span>
+          <span>Kanlı Ay sezonu başladı — sezonluk ödül yolu açıldı</span>
+          <span class="ticker__sep" aria-hidden="true">◆</span>
+          <span>Kurt vs İnsan Kupası kayıtları açık — 50.000 ₺ ödül havuzu</span>
+          <span class="ticker__sep" aria-hidden="true">◆</span>
+          <span>Buz Kurdu kampanyası 9 Aralık'a kadar sürüyor</span>
+          <span class="ticker__sep" aria-hidden="true">◆</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- HABERLER -->
+    <section class="section news-section" id="haberler" data-section="haberler">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="section-head__left">
+            <span class="eyebrow"><span></span> Haberler &amp; Etkinlikler</span>
+            <h2 class="section-title">Savaş alanından<br /><em>son gelişmeler</em></h2>
+          </div>
+          <div class="section-head__right">
+            <p class="section-desc">Yama notları, sezon etkinlikleri ve sınırlı kampanyalar. Avcı kal, güncel kal.</p>
+            <button class="link-arrow" type="button" data-news-all>
+              Tüm haberler <svg class="icon"><use href="#i-arrow-right"></use></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="tabs" id="news-tabs" role="tablist" aria-label="Haber kategorileri" data-reveal>
+          <span class="tabs__thumb" aria-hidden="true"></span>
+          <button class="tab is-active" type="button" role="tab" aria-selected="true" data-filter="all">Tümü</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-filter="patch">Yama Notları</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-filter="event">Etkinlikler</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-filter="campaign">Kampanyalar</button>
+        </div>
+
+        <div class="news-grid" id="news-grid" aria-live="polite"></div>
+        <div class="empty-state" id="news-empty" hidden>
+          <svg class="icon"><use href="#i-alert"></use></svg>
+          <p>Bu kategoride henüz haber yok. Yakında yeni içerikler eklenecek.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- KURTLAR & SİLAHLAR -->
+    <section class="section arsenal-section" id="cephanelik" data-section="cephanelik">
+      <div class="arsenal-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="section-head__left">
+            <span class="eyebrow"><span></span> Cephanelik</span>
+            <h2 class="section-title">Kurtlar &amp;<br /><em>Silahlar</em></h2>
+          </div>
+          <div class="section-head__right">
+            <p class="section-desc">Beş farklı kurt sınıfı, yedi özel silah. Her avın kendi avcısı, her avcının kendi tarzı var.</p>
+          </div>
+        </div>
+
+        <div class="arsenal-switch" data-reveal>
+          <div class="tabs tabs--arsenal" id="arsenal-tabs" role="tablist" aria-label="Cephanelik sekmeleri">
+            <span class="tabs__thumb" aria-hidden="true"></span>
+            <button class="tab is-active" type="button" role="tab" aria-selected="true" data-tab="wolves">
+              <svg class="icon"><use href="#i-wolf"></use></svg> Kurtlar
+            </button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-tab="weapons">
+              <svg class="icon"><use href="#i-target"></use></svg> Silahlar
+            </button>
+          </div>
+          <span class="arsenal-switch__hint" id="arsenal-hint">Roller, yetenekler ve savaş istatistikleri</span>
+        </div>
+
+        <div class="arsenal-panel" id="panel-wolves" role="tabpanel">
+          <div class="wolves-grid" id="wolves-grid"></div>
+        </div>
+
+        <div class="arsenal-panel" id="panel-weapons" role="tabpanel" hidden>
+          <div class="weapon-filters" id="weapon-filters" role="group" aria-label="Silah türü filtresi">
+            <button class="chip is-active" type="button" data-weapon-filter="all">Tümü</button>
+            <button class="chip" type="button" data-weapon-filter="rifle">Tüfekler</button>
+            <button class="chip" type="button" data-weapon-filter="sniper">Nişancı</button>
+            <button class="chip" type="button" data-weapon-filter="heavy">Ağır Silah</button>
+            <button class="chip" type="button" data-weapon-filter="sidearm">Yan Silah</button>
+          </div>
+          <div class="weapons-list" id="weapons-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HARİTALAR -->
+    <section class="section maps-section" id="haritalar" data-section="haritalar">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="section-head__left">
+            <span class="eyebrow"><span></span> Haritalar &amp; Modlar</span>
+            <h2 class="section-title">Her köşede<br /><em>yeni bir av</em></h2>
+          </div>
+          <div class="section-head__right">
+            <p class="section-desc">Sınır kapılarından sisli tapınaklara uzanan üç farklı savaş alanı. Üç farklı ritim, tek bir av.</p>
+          </div>
+        </div>
+
+        <div class="maps-grid" id="maps-grid"></div>
+
+        <div class="modes-block">
+          <div class="modes-block__head" data-reveal>
+            <h3 class="sub-title">Oyun Modları</h3>
+            <span class="modes-block__note">Her mod, farklı bir av disiplini</span>
+          </div>
+          <div class="modes-grid" id="modes-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- İNDİR -->
+    <section class="section download-section" id="indir" data-section="indir">
+      <div class="container">
+        <div class="download-panel" data-reveal>
+          <div class="download-panel__bg" aria-hidden="true"></div>
+          <div class="download-panel__grid" aria-hidden="true"></div>
+
+          <div class="download-panel__content">
+            <span class="eyebrow"><span></span> İndir &amp; Oyna</span>
+            <h2 class="section-title">Av başlamaya<br /><em>hazır.</em></h2>
+            <p class="download-panel__desc">
+              Bloodfang istemcisini indir, hesabını oluştur ve ilk avına çık. Tek bir kurulum,
+              beş kurt sınıfı, sınırsız taktik.
+            </p>
+
+            <div class="version-grid">
+              <div class="version-item">
+                <span>Sürüm</span>
+                <strong data-config="version">v1.4.2</strong>
+              </div>
+              <div class="version-item">
+                <span>Boyut</span>
+                <strong data-config="size">18.4 GB</strong>
+              </div>
+              <div class="version-item">
+                <span>Yayın</span>
+                <strong data-config="date">28 Kasım 2026</strong>
+              </div>
+              <div class="version-item">
+                <span>Platform</span>
+                <strong>PC · 64-bit</strong>
+              </div>
+            </div>
+
+            <div class="download-panel__actions">
+              <button class="btn btn--primary btn--lg" type="button" data-download>
+                <svg class="icon"><use href="#i-download"></use></svg>
+                PC İÇİN İNDİR
+              </button>
+              <button class="btn btn--outline btn--lg" type="button" data-copy-checksum>
+                <svg class="icon"><use href="#i-copy"></use></svg>
+                SHA-256
+              </button>
+            </div>
+
+            <div class="download-note">
+              <span class="age-badge">18+</span>
+              <p>Ücretsiz oyna. Kurulum <strong data-config="size">18.4 GB</strong> disk alanı gerektirir.</p>
+            </div>
+          </div>
+
+          <div class="requirements">
+            <div class="requirements__head">
+              <span class="requirements__icon"><svg class="icon"><use href="#i-windows"></use></svg></span>
+              <div>
+                <h3>Sistem Gereksinimleri</h3>
+                <p>Windows 10 / 11 · 64-bit</p>
+              </div>
+            </div>
+            <table class="requirements__table">
+              <thead>
+                <tr>
+                  <th scope="col"></th>
+                  <th scope="col">Minimum</th>
+                  <th scope="col">Önerilen</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">İşletim Sistemi</th><td>Windows 10 64-bit</td><td>Windows 11 64-bit</td></tr>
+                <tr><th scope="row">İşlemci</th><td>Intel i5-8400 / Ryzen 5 2600</td><td>Intel i7-12700 / Ryzen 7 5800X</td></tr>
+                <tr><th scope="row">Bellek</th><td>8 GB RAM</td><td>16 GB RAM</td></tr>
+                <tr><th scope="row">Ekran Kartı</th><td>GTX 1060 6 GB / RX 580</td><td>RTX 3070 / RX 6800</td></tr>
+                <tr><th scope="row">Depolama</th><td>25 GB HDD</td><td>25 GB SSD</td></tr>
+                <tr><th scope="row">DirectX</th><td>DirectX 12</td><td>DirectX 12 Ultimate</td></tr>
+              </tbody>
+            </table>
+            <div class="requirements__foot">
+              <span><svg class="icon"><use href="#i-check"></use></svg> Anti-cheat korumalı</span>
+              <span><svg class="icon"><use href="#i-check"></use></svg> Türkçe dil desteği</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" id="destek">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand" href="#anasayfa" aria-label="Bloodfang ana sayfa">
+            <img class="brand__mark" src="assets/img/logo.svg" alt="" width="40" height="40" />
+            <span class="brand__text">BLOOD<em>FANG</em></span>
+          </a>
+          <p>Joygame evreninde geçen biyoteknoloji savaşı. İnsan kal, kurt gibi savaş.</p>
+          <form class="newsletter" id="newsletter-form" novalidate>
+            <label class="sr-only" for="newsletter-email">E-posta adresi</label>
+            <input id="newsletter-email" type="email" name="email" placeholder="E-posta adresin" autocomplete="email" required />
+            <button class="btn btn--primary btn--sm" type="submit" aria-label="Bültene katıl">
+              <svg class="icon"><use href="#i-arrow-right"></use></svg>
+            </button>
+          </form>
+          <div class="socials" id="footer-socials"></div>
+        </div>
+
+        <nav class="footer__col" aria-label="Oyun">
+          <h3>Oyun</h3>
+          <a href="#haberler">Haberler</a>
+          <a href="#cephanelik">Kurtlar &amp; Silahlar</a>
+          <a href="#haritalar">Haritalar &amp; Modlar</a>
+          <a href="#indir">İndir</a>
+          <a href="#indir">Sistem Gereksinimleri</a>
+        </nav>
+
+        <nav class="footer__col" aria-label="Topluluk">
+          <h3>Topluluk</h3>
+          <a href="#" data-social="discord">Discord</a>
+          <a href="#" data-soon="Turnuvalar">Turnuvalar</a>
+          <a href="#" data-soon="Yayıncı Programı">Yayıncı Programı</a>
+          <a href="#" data-soon="Yaratıcı Atölye">Yaratıcı Atölye</a>
+          <a href="#destek">Destek Merkezi</a>
+        </nav>
+
+        <nav class="footer__col" aria-label="Kurumsal">
+          <h3>Kurumsal</h3>
+          <a href="#" data-soon="Hakkımızda">Hakkımızda</a>
+          <a href="#" data-soon="Kariyer">Kariyer</a>
+          <a href="#" data-soon="Basın Kiti">Basın Kiti</a>
+          <a href="mailto:destek@bloodfang.game">İletişim</a>
+          <a href="#" data-legal="Kullanım Koşulları">Kullanım Koşulları</a>
+        </nav>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© <span id="footer-year">2026</span> Bloodfang Online. Tüm hakları saklıdır. Joygame iş birliğiyle.</p>
+        <div class="footer__legal" id="footer-legal"></div>
+        <div class="footer__badges">
+          <span class="age-badge">18+</span>
+          <span class="footer__rating">Şiddet · Çevrimiçi Etkileşim</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer__watermark" aria-hidden="true">BLOODFANG</div>
+  </footer>
+
+  <!-- MODALLAR -->
+  <div class="modal" id="news-modal" hidden aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog modal__dialog--news" role="dialog" aria-modal="true" aria-labelledby="news-modal-title">
+      <button class="modal__close" type="button" data-close-modal aria-label="Pencereyi kapat">
+        <svg class="icon"><use href="#i-close"></use></svg>
+      </button>
+      <div id="news-modal-content"></div>
+    </div>
+  </div>
+
+  <div class="modal" id="auth-modal" hidden aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog modal__dialog--auth" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+      <button class="modal__close" type="button" data-close-modal aria-label="Pencereyi kapat">
+        <svg class="icon"><use href="#i-close"></use></svg>
+      </button>
+      <div class="auth">
+        <div class="auth__intro">
+          <span class="eyebrow"><span></span> Avcı Erişimi</span>
+          <h2 id="auth-title">Sürüye <em>katıl.</em></h2>
+          <p id="auth-intro-text">Hesabınla giriş yap, sezon ilerlemeni ve envanterini her cihazda koru.</p>
+          <ul class="auth__list">
+            <li><svg class="icon"><use href="#i-check"></use></svg> Sezon ödülleri ve envanter</li>
+            <li><svg class="icon"><use href="#i-check"></use></svg> Bulut kayıt ve çapraz platform</li>
+            <li><svg class="icon"><use href="#i-check"></use></svg> Özel etkinliklere erken erişim</li>
+          </ul>
+          <div class="auth__art" aria-hidden="true">
+            <img src="assets/img/wolves/guardian.svg" alt="" loading="lazy" />
+          </div>
+        </div>
+        <div class="auth__form">
+          <div class="tabs tabs--auth" id="auth-tabs" role="tablist" aria-label="Giriş veya kayıt">
+            <span class="tabs__thumb" aria-hidden="true"></span>
+            <button class="tab is-active" type="button" role="tab" aria-selected="true" data-auth-tab="login">Giriş Yap</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-auth-tab="register">Kayıt Ol</button>
+          </div>
+
+          <form class="auth-form" id="login-form" novalidate>
+            <label class="field">
+              <span>E-posta</span>
+              <input type="email" name="email" placeholder="avci@bloodfang.game" autocomplete="email" required />
+            </label>
+            <label class="field">
+              <span>Şifre</span>
+              <div class="field__wrap">
+                <input type="password" name="password" placeholder="••••••••" autocomplete="current-password" minlength="6" required />
+                <button class="field__eye" type="button" data-toggle-password aria-label="Şifreyi göster">
+                  <svg class="icon"><use href="#i-eye"></use></svg>
+                </button>
+              </div>
+            </label>
+            <div class="field__row">
+              <label class="checkbox"><input type="checkbox" name="remember" checked /> <span>Beni hatırla</span></label>
+              <button class="text-link" type="button" data-soon="Şifre sıfırlama">Şifremi unuttum</button>
+            </div>
+            <button class="btn btn--primary btn--block" type="submit">GİRİŞ YAP</button>
+            <p class="form-note">Devam ederek <a href="#" data-legal="Kullanım Koşulları">Kullanım Koşulları</a>'nı kabul etmiş olursun.</p>
+          </form>
+
+          <form class="auth-form" id="register-form" hidden novalidate>
+            <label class="field">
+              <span>Avcı Adı</span>
+              <input type="text" name="nickname" placeholder="GeceAvcisi" autocomplete="nickname" minlength="3" required />
+            </label>
+            <label class="field">
+              <span>E-posta</span>
+              <input type="email" name="email" placeholder="avci@bloodfang.game" autocomplete="email" required />
+            </label>
+            <label class="field">
+              <span>Şifre</span>
+              <div class="field__wrap">
+                <input type="password" name="password" placeholder="En az 6 karakter" autocomplete="new-password" minlength="6" required />
+                <button class="field__eye" type="button" data-toggle-password aria-label="Şifreyi göster">
+                  <svg class="icon"><use href="#i-eye"></use></svg>
+                </button>
+              </div>
+            </label>
+            <label class="checkbox checkbox--block"><input type="checkbox" name="terms" required /> <span>Kullanım koşullarını ve gizlilik politikasını okudum, kabul ediyorum.</span></label>
+            <button class="btn btn--primary btn--block" type="submit">HESAP OLUŞTUR</button>
+          </form>
+
+          <div class="auth__platforms">
+            <span>veya</span>
+            <div>
+              <button class="btn btn--outline btn--sm" type="button" data-soon="Steam ile giriş"><svg class="icon"><use href="#i-steam"></use></svg> Steam</button>
+              <button class="btn btn--outline btn--sm" type="button" data-soon="Discord ile giriş"><svg class="icon"><use href="#i-discord"></use></svg> Discord</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="download-modal" hidden aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog modal__dialog--download" role="dialog" aria-modal="true" aria-labelledby="download-title">
+      <button class="modal__close" type="button" data-close-modal aria-label="Pencereyi kapat">
+        <svg class="icon"><use href="#i-close"></use></svg>
+      </button>
+      <div class="download-modal">
+        <div class="download-modal__art" aria-hidden="true">
+          <img src="assets/img/hero.svg" alt="" />
+          <span class="download-modal__badge">PC</span>
+        </div>
+        <div class="download-modal__body">
+          <span class="eyebrow"><span></span> Kurulum Paketi</span>
+          <h2 id="download-title">BLOODFANG <em data-config="version">v1.4.2</em></h2>
+          <p id="download-modal-note">İstemci sunucuları hazırlanıyor. İndirme bağlantısı yayınlandığında buradan ulaşabilirsin.</p>
+          <div class="download-modal__meta">
+            <div><span>Dosya</span><strong id="download-file">BloodFang_Setup_1.4.2.exe</strong></div>
+            <div><span>Boyut</span><strong data-config="size">18.4 GB</strong></div>
+            <div><span>Yayın</span><strong data-config="date">28 Kasım 2026</strong></div>
+          </div>
+          <div class="download-modal__actions">
+            <button class="btn btn--primary btn--block" type="button" id="download-start">
+              <svg class="icon"><use href="#i-download"></use></svg>
+              İNDİRMEYİ BAŞLAT
+            </button>
+            <button class="btn btn--outline btn--block" type="button" data-close-modal>DAHA SONRA</button>
+          </div>
+          <p class="download-modal__checksum">SHA-256: <code data-config="checksum">—</code></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="false"></div>
+
+  <button class="to-top" id="to-top" type="button" aria-label="Sayfanın başına dön">
+    <svg class="icon"><use href="#i-arrow-up"></use></svg>
+  </button>
+
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
