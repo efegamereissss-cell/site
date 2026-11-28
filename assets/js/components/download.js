@@ -50,13 +50,6 @@ export function initDownload() {
     if (copyTrigger) {
       event.preventDefault();
       copyText(siteConfig.release.checksum, 'SHA-256 özeti panoya kopyalandı.');
-      return;
-    }
-
-    const trailerTrigger = event.target.closest('[data-trailer]');
-    if (trailerTrigger) {
-      event.preventDefault();
-      toast('Fragman yakında yayınlanacak. Takipte kal.', 'info', 4000);
     }
   });
 
