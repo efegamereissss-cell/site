@@ -10,41 +10,14 @@
 }
 .hero__bg {
   position: absolute;
-  inset: -8% 0 0 0;
-  z-index: -4;
+  inset: 0;
+  z-index: -1;
+  background: #080a0f;
 }
 .hero__bg img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 62% 42%;
-}
-.hero__scrim {
-  position: absolute;
-  inset: 0;
-  z-index: -3;
-  background:
-    #111 0%, rgba(5, 7, 11, 0.82) 30%, rgba(5, 7, 11, 0.28) 62%, rgba(5, 7, 11, 0.08) 100%),
-    #111 0%, rgba(8, 10, 15, 0.45) 26%, transparent 55%),
-    #111 0%, transparent 30%);
-}
-.hero__vignette {
-  position: absolute;
-  inset: 0;
-  z-index: -2;
-  background: #111 100%);
-  pointer-events: none;
-}
-.hero__spot {
-  position: absolute;
-  top: var(--my, 40%);
-  left: var(--mx, 55%);
-  z-index: -2;
-  width: 760px;
-  height: 760px;
-  border-radius: 50%;
-  background: #111 0%, rgba(37, 99, 235, 0.06) 40%, transparent 68%);
-  pointer-events: none;
 }
 
 .hero__inner {

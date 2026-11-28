@@ -75,15 +75,6 @@
     min-height: auto;
     padding-top: calc(var(--header-h) + 80px);
   }
-  .hero__bg img {
-    object-position: 68% 40%;
-  }
-  .hero__scrim {
-    background:
-      #111 0%, rgba(5, 7, 11, 0.68) 55%, rgba(5, 7, 11, 0.3) 100%),
-      #111 0%, rgba(8, 10, 15, 0.5) 30%, transparent 62%),
-      #111, transparent 40%);
-  }
   .hero__inner {
     padding-bottom: 18px;
   }

@@ -167,7 +167,6 @@ function initMobileNav() {
 
 function initHeroEffects() {
   const hero = $('.hero');
-  const bg = $('.hero__bg');
   const header = $('#site-header');
   const progress = $('#page-progress-bar');
   const toTop = $('#to-top');
@@ -184,10 +183,6 @@ function initHeroEffects() {
 
     const docHeight = document.documentElement.scrollHeight - window.innerHeight;
     if (progress) progress.style.width = `${docHeight > 0 ? Math.min(100, (y / docHeight) * 100) : 0}%`;
-
-    if (bg && !prefersReducedMotion && y < window.innerHeight * 1.15) {
-      bg.style.transform = `translate3d(0, ${y * 0.2}px, 0) scale(1.045)`;
-    }
 
     updateScrollSpy();
   };
