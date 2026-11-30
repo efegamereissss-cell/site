@@ -1,31 +1,16 @@
 import { siteConfig } from '../config/site.js';
-import {
-  $,
-  $$,
-  debounce,
-  formatNumber,
-  icon,
-  initReveal,
-  prefersReducedMotion,
-  toast,
-} from '../utils.js';
+import { $, $$ , debounce, icon, initReveal, prefersReducedMotion, toast } from '../utils.js';
 
 let navBooted = false;
 let currentSection = '';
 
 
 export function applyConfig() {
-  const { game, release, server } = siteConfig;
+  const author = siteConfig.author || {};
   const values = {
-    season: game.season,
-    status: server.status,
-    players: formatNumber(server.players),
-    region: server.region,
-    ping: `${server.ping}`,
-    version: release.version,
-    size: release.size,
-    date: release.date,
-    checksum: release.checksum,
+    authorName: author.name || 'onlyany_',
+    authorRole: author.role || 'Yazılımcı',
+    authorTagline: author.tagline || '',
   };
 
   $$('[data-config]').forEach((element) => {
@@ -37,50 +22,6 @@ export function applyConfig() {
 
   const year = $('#footer-year');
   if (year) year.textContent = String(new Date().getFullYear());
-}
-
-
-function renderStats() {
-  const container = $('#hero-stats');
-  if (!container) return;
-
-  container.innerHTML = siteConfig.stats
-    .map((stat) => {
-      const decimals = Number.isInteger(stat.value) ? 0 : 1;
-      return `
-        <div class="hero-stat">
-          <span class="hero-stat__value" data-value="${stat.value}" data-decimals="${decimals}">
-            ${formatNumber(stat.value, { minimumFractionDigits: 0, maximumFractionDigits: decimals })}<span>${stat.suffix || ''}</span>
-          </span>
-          <span class="hero-stat__label">${stat.label}</span>
-        </div>`;
-    })
-    .join('');
-
-  if (prefersReducedMotion) return;
-
-  const values = $$('.hero-stat__value', container);
-  window.setTimeout(() => {
-    values.forEach((element) => {
-      const target = Number(element.dataset.value);
-      const decimals = Number(element.dataset.decimals || 0);
-      const suffix = siteConfig.stats.find((stat) => stat.value === target)?.suffix || '';
-      const duration = 1500;
-      const start = performance.now();
-
-      const tick = (now) => {
-        const progress = Math.min(1, (now - start) / duration);
-        const eased = 1 - Math.pow(1 - progress, 3);
-        const value = target * eased;
-        element.innerHTML = `${formatNumber(value, {
-          minimumFractionDigits: 0,
-          maximumFractionDigits: decimals,
-        })}<span>${suffix}</span>`;
-        if (progress < 1) requestAnimationFrame(tick);
-      };
-      requestAnimationFrame(tick);
-    });
-  }, 420);
 }
 
 
@@ -160,7 +101,7 @@ function initMobileNav() {
   window.addEventListener(
     'resize',
     debounce(() => {
-      if (window.innerWidth > 1180) close();
+      if (window.innerWidth > 900) close();
     }, 120)
   );
 }
@@ -168,7 +109,6 @@ function initMobileNav() {
 function initHeroEffects() {
   const hero = $('.hero');
   const header = $('#site-header');
-  const progress = $('#page-progress-bar');
   const toTop = $('#to-top');
   if (!hero) return;
 
@@ -180,9 +120,6 @@ function initHeroEffects() {
 
     header?.classList.toggle('is-scrolled', y > 10);
     toTop?.classList.toggle('is-visible', y > 650);
-
-    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-    if (progress) progress.style.width = `${docHeight > 0 ? Math.min(100, (y / docHeight) * 100) : 0}%`;
 
     updateScrollSpy();
   };
@@ -196,19 +133,10 @@ function initHeroEffects() {
   window.addEventListener('resize', debounce(update, 120));
   update();
 
-  if (!prefersReducedMotion && window.matchMedia('(pointer: fine)').matches) {
-    hero.addEventListener('pointermove', (event) => {
-      const rect = hero.getBoundingClientRect();
-      hero.style.setProperty('--mx', `${((event.clientX - rect.left) / rect.width) * 100}%`);
-      hero.style.setProperty('--my', `${((event.clientY - rect.top) / rect.height) * 100}%`);
-    });
-  }
-
   toTop?.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
   });
 }
-
 
 function initFooter() {
   const socials = $('#footer-socials');
@@ -223,13 +151,6 @@ function initFooter() {
           ${icon(social.icon)}
         </a>`;
       })
-      .join('');
-  }
-
-  const legal = $('#footer-legal');
-  if (legal) {
-    legal.innerHTML = siteConfig.legal
-      .map((item) => `<a href="${item.href}" data-legal="${item.label}">${item.label}</a>`)
       .join('');
   }
 }
@@ -258,28 +179,12 @@ function initLinkFeedback() {
       toast(`${soon.dataset.soon} çok yakında yayında.`, 'info');
     }
   });
-
-  const newsletter = $('#newsletter-form');
-  if (newsletter) {
-    newsletter.addEventListener('submit', (event) => {
-      event.preventDefault();
-      const input = $('#newsletter-email');
-      if (!input || !input.checkValidity()) {
-        if (input) input.reportValidity();
-        return;
-      }
-      toast('Bültene kaydoldun. İlk sezon bülteni yakında gelecek.', 'success');
-      newsletter.reset();
-    });
-  }
 }
-
 
 export function initNavigation() {
   if (navBooted) return;
   navBooted = true;
 
-  renderStats();
   initMobileNav();
   initHeroEffects();
   initFooter();
@@ -287,7 +192,7 @@ export function initNavigation() {
   initReveal();
 
   const initial = window.location.hash ? window.location.hash.replace('#', '') : 'anasayfa';
-  setActiveSection(initial === 'destek' ? 'indir' : initial);
+  setActiveSection(initial);
 
   window.addEventListener(
     'resize',
@@ -297,7 +202,6 @@ export function initNavigation() {
     }, 150)
   );
 
-  // Yazı tipleri yüklendiğinde göstergeyi yeniden hizala
   if (document.fonts?.ready) {
     document.fonts.ready.then(() => {
       const active = $(`#main-nav [data-nav="${currentSection}"]`);
